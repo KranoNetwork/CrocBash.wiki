@@ -11,7 +11,7 @@ There are 8 weeks left until the end of the semester. To give us a bit of a buff
  * Have instructions show up in front of player at the beginnig
  * Fix scale of the game scene
  * Remove the replay thing and the exit thing
- * Get the crocs to animate
+ * Get the crocs to animate [DONE]
  * Look into adding simple vfx to the crocs
  * Adjust the croc positions -> need to be closer to the player and in 180 rather than 360
   
@@ -30,8 +30,8 @@ There are 8 weeks left until the end of the semester. To give us a bit of a buff
   
 ## Weekly Breakdown
 ### Weeks 9 - 10 (Mar 18-29)
- * Croc animations
- * Adjust level progression
+ * Croc animations  [DONE]
+ * Adjust level progression [DONE]
  * Wireframe flashing bug -> fix
 
 ### Weeks 11 - 12 (Apr 1-12)
