@@ -37,7 +37,7 @@ There are 8 weeks left until the end of the semester. To give us a bit of a buff
 ### Weeks 11 - 12 (Apr 1-12)
  * New audio assets
  * Environment details 
- * Crocs positions
+ * Crocs positions [DONE]
  * Thing for the crocs to pop out of
 
 ### Weeks 13 - 14 (Apr 15-26)
