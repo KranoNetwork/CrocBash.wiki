@@ -33,6 +33,8 @@ There are 8 weeks left until the end of the semester. To give us a bit of a buff
  * Croc animations  [DONE]
  * Adjust level progression [DONE]
  * Wireframe flashing bug -> fix
+ * Bug fixing -> tag manager
+ * UI 
 
 ### Weeks 11 - 12 (Apr 1-12)
  * New audio assets
