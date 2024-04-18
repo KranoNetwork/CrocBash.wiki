@@ -32,20 +32,20 @@ There are 8 weeks left until the end of the semester. To give us a bit of a buff
 ### Weeks 9 - 10 (Mar 18-29)
  * Croc animations  [DONE]
  * Adjust level progression [DONE]
- * Wireframe flashing bug -> fix [CHECK LATER]
+ * Wireframe flashing bug -> fix [DONE]
  * Bug fixing -> tag manager [DONE]
- * UI [NEXT SPRINT]
+ * UI [DONE]
 
 ### Weeks 11 - 12 (Apr 1-12)
- * New audio assets
- * Environment details 
+ * New audio assets [DONE]
+ * Environment details [IN PROGRESS]
  * Crocs positions [DONE]
  * Thing for the crocs to pop out of
- * UI
+ * UI [DONE]
 
 ### Weeks 13 - 14 (Apr 15-26)
  * Fix lighting 
  * Re-bake lighting
- * Implement Audio
+ * Implement Audio [IN PROGRESS]
  * Straggling things and bug fixing
-   * Check for wireframe flashing bug
+   * Check for wireframe flashing bug [DONE]
