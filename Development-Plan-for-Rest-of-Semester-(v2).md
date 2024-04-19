@@ -8,20 +8,50 @@ There are 3 weeks before the end of the semester and 2 weeks before the hard dea
 
 ## Tasks to Be Done
 ### Art/Environemnt 
- * 
+ * Scene props
+ * Improve lighting
+ * Thing for crocs to pop out from
+ * Adjust scale of things -> crocs and scene should be smaller
+ * Scene movement -> background animations
   
 ### Gameplay
- * 
+ * Implement animations
+ * Croc positions -> player shouldn't have to turn to see them
+ * More positive text on end game UI
+ * Have crocs disappear after a set time if they aren't hit
+ * Make crocs smaller so they are harder to hit
+ * Remove the pointer from the controller and recticle
+ * Playtesting to ensure it's fun
+ * Have gameplay get more difficult as the game progresses
   
 ### Audio
- * 
+ * Going down/de-spawn sound
+ * Sound FX for background animation and movement -> little sword battle, canon fires
   
 ## Weekly Breakdown
 ### Week 13
- * 
+#### Art/Environment
+ * Scene props
+ * Improve lighting
+ * Thing for crocs to pop out from
+#### Gameplay
+ * Implement animations
+ * Croc positions -> player shouldn't have to turn to see them
+ * More positive text on end game UI
+ * Make crocs smaller so they are harder to hit
+ * Playtesting
+#### Audio
+ * Going down/de-spawn sound
   
 ### Week 14
- * 
+#### Audio
+ * Sound FX for background animation and movement -> little sword battle, canon fires
+#### Gameplay
+ * Have crocs disappear after a set time if they aren't hit
+ * Playtesting
+#### Art/Environment
+ * Adjust scale of things -> crocs and scene should be smaller
+ * Scene movement -> background animations
   
 ### Week 15
  * 
