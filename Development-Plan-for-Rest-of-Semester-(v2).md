@@ -15,7 +15,7 @@ There are 3 weeks before the end of the semester and 2 weeks before the hard dea
  * Scene movement -> background animations
   
 ### Gameplay
- * Implement animations
+ * Implement animations [IN PROGRESS]
  * Croc positions -> player shouldn't have to turn to see them
  * More positive text on end game UI
  * Have crocs disappear after a set time if they aren't hit
