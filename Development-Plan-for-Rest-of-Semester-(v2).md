@@ -37,7 +37,7 @@ There are 3 weeks before the end of the semester and 2 weeks before the hard dea
 #### Gameplay
  * Implement animations
  * Croc positions -> player shouldn't have to turn to see them [DONE]
- * More positive text on end game UI
+ * More positive text on end game UI [DONE]
  * Make crocs smaller so they are harder to hit [DONE]
  * Playtesting
 #### Audio
