@@ -31,14 +31,14 @@ There are 3 weeks before the end of the semester and 2 weeks before the hard dea
 ## Weekly Breakdown
 ### Week 13
 #### Art/Environment
- * Scene props
+ * Scene props [IN PROGRESS]
  * Improve lighting
  * Thing for crocs to pop out from
 #### Gameplay
  * Implement animations
- * Croc positions -> player shouldn't have to turn to see them
+ * Croc positions -> player shouldn't have to turn to see them [DONE]
  * More positive text on end game UI
- * Make crocs smaller so they are harder to hit
+ * Make crocs smaller so they are harder to hit [DONE]
  * Playtesting
 #### Audio
  * Going down/de-spawn sound
