@@ -33,7 +33,7 @@ There are 3 weeks before the end of the semester and 2 weeks before the hard dea
 #### Art/Environment
  * Scene props [IN PROGRESS]
  * Improve lighting
- * Thing for crocs to pop out from
+ * Thing for crocs to pop out from [IN PROGRESS]
 #### Gameplay
  * Implement animations [DONE]
  * Croc positions -> player shouldn't have to turn to see them [DONE]
@@ -50,7 +50,7 @@ There are 3 weeks before the end of the semester and 2 weeks before the hard dea
  * Have crocs disappear after a set time if they aren't hit [DONE]
  * Playtesting
 #### Art/Environment
- * Adjust scale of things -> crocs and scene should be smaller
+ * Adjust scale of things -> crocs and scene should be smaller [DONE]
  * Scene movement -> background animations
   
 ### Week 15
