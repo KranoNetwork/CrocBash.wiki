@@ -41,13 +41,13 @@ There are 3 weeks before the end of the semester and 2 weeks before the hard dea
  * Make crocs smaller so they are harder to hit [DONE]
  * Playtesting
 #### Audio
- * Going down/de-spawn sound
+ * Going down/de-spawn sound [DONE]
   
 ### Week 14
 #### Audio
  * Sound FX for background animation and movement -> little sword battle, canon fires
 #### Gameplay
- * Have crocs disappear after a set time if they aren't hit
+ * Have crocs disappear after a set time if they aren't hit [IN PROGRESS]
  * Playtesting
 #### Art/Environment
  * Adjust scale of things -> crocs and scene should be smaller
