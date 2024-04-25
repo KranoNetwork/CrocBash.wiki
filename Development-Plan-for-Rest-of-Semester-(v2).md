@@ -33,7 +33,7 @@ There are 3 weeks before the end of the semester and 2 weeks before the hard dea
 #### Art/Environment
  * Scene props [IN PROGRESS]
  * Improve lighting
- * Thing for crocs to pop out from [IN PROGRESS]
+ * Thing for crocs to pop out from [DONE]
 #### Gameplay
  * Implement animations [DONE]
  * Croc positions -> player shouldn't have to turn to see them [DONE]
@@ -47,7 +47,7 @@ There are 3 weeks before the end of the semester and 2 weeks before the hard dea
 #### Audio
  * Sound FX for background animation and movement -> little sword battle, canon fires
 #### Gameplay
- * Have crocs disappear after a set time if they aren't hit [DONE]
+ * Have crocs disappear after a set time if they aren't hit [BROKEN -> croc spawn system needs to be redone :P] 
  * Playtesting
 #### Art/Environment
  * Adjust scale of things -> crocs and scene should be smaller [DONE]
