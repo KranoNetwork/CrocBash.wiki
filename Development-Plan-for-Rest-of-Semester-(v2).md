@@ -31,7 +31,7 @@ There are 3 weeks before the end of the semester and 2 weeks before the hard dea
 ## Weekly Breakdown
 ### Week 13
 #### Art/Environment
- * Scene props [IN PROGRESS]
+ * Scene props [DONE]
  * Improve lighting
  * Thing for crocs to pop out from [DONE]
 #### Gameplay
@@ -45,13 +45,14 @@ There are 3 weeks before the end of the semester and 2 weeks before the hard dea
   
 ### Week 14
 #### Audio
- * Sound FX for background animation and movement -> little sword battle, canon fires
+ * Sound FX for background animation and movement -> little sword battle, canon fires [OUT OF SCOPE]
 #### Gameplay
- * Have crocs disappear after a set time if they aren't hit [BROKEN -> croc spawn system needs to be redone :P] 
+ * Have crocs disappear after a set time if they aren't hit [DONE] 
  * Playtesting
 #### Art/Environment
  * Adjust scale of things -> crocs and scene should be smaller [DONE]
- * Scene movement -> background animations
+ * Scene movement -> background animations [OUT OF SCOPE]
   
 ### Week 15
- * 
+ * Bug fixing [DONE]
+ * Gather deliverables [DONE]
